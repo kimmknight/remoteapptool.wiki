@@ -4,5 +4,5 @@
 
 ## Other information:
 
-* [Compatibility Table](https://github.com/kimmknight/remoteapptool/wiki/Windows-Compatibility)
-* [Version History (Pre-GitHub)](https://github.com/kimmknight/remoteapptool/wiki/Version-history-(pre-GitHub))
+* [Compatibility chart](https://github.com/kimmknight/remoteapptool/wiki/Windows-Compatibility)
+* [Version history (pre-GitHub)](https://github.com/kimmknight/remoteapptool/wiki/Version-history-(pre-GitHub))
