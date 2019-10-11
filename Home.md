@@ -1,6 +1,6 @@
 ## Guides:
 
-* [Create a RemoteApp and use it on another computer](https://github.com/kimmknight/remoteapptool/wiki/Tutorial:-Create-a-RemoteApp-and-use-it-on-another-computer)
+* [Create a RemoteApp and use it on another computer](https://github.com/kimmknight/remoteapptool/wiki/Create-a-RemoteApp-and-use-it-on-another-computer)
 
 ## Other information:
 
