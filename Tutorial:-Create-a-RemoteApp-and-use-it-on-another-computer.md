@@ -1,5 +1,3 @@
-# Create a RemoteApp and use it on another computer
-
 This guide shows you how to use RemoteApp Tool 5.3.0.0 to create a RemoteApp on a HOST computer and then use the app remotely from a CLIENT computer.
 
 In this scenario we create a RemoteApp for the software GIMP 2 which is installed on the HOST computer. The CLIENT computer will run GIMP 2 remotely. Both computers are on the same local network.
