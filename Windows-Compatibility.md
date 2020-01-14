@@ -22,7 +22,7 @@
 | Windows 10 | Pro Education | NO | |
 | Windows 10 | Education | **YES** | |
 | Windows 10 | Enterprise | **YES** | |
-| Windows Server 2008/R2 | ? | **YES** | * Untested, update if you know! |
+| Windows Server 2008/R2 | Standard | **YES** | tested: 6.1 Build 7600 |
 | Windows Server 2012/R2 | Foundation | NO | |
 | Windows Server 2012/R2 | Essentials | NO | |
 | Windows Server 2012/R2 | Standard | **YES** | |
