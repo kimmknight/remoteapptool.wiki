@@ -4,7 +4,7 @@ In this scenario we create a RemoteApp for the software GIMP 2 which is installe
 
 ## 1. Enable Remote Desktop (HOST)
 
-Remote Desktop can be enabled from **Remote **tab in the **System Properties** window.
+Remote Desktop can be enabled from **Remote** tab in the **System Properties** window.
 
 You can get to System Properties in a different ways, depending on your operating system.
 
