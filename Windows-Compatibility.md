@@ -12,6 +12,7 @@
 | Windows 7 | Home Basic | NO | |
 | Windows 7 | Home Premium | NO | |
 | Windows 7 | Professional | NO | |
+| Windows 7 | Enterprise| **YES** | |
 | Windows 7 | Ultimate | **YES** | |
 | Windows 8/8.1 | Core/Standard | NO | |
 | Windows 8/8.1 | Pro | NO | |
