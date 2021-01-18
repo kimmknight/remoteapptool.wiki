@@ -34,3 +34,10 @@
 | Windows Server 2019 | Essentials | NO | |
 | Windows Server 2019 | Standard | **YES** | |
 | Windows Server 2019 | Datacenter | **YES** | |
+
+# Limitations
+On client versions of Windows (XP / Vista / 7/8 / 8.1 / 10), there is a limit to one active user session.
+
+Windows Server is limited to 2 sessions (No RDS licenses).
+
+To get around the restrictions, you can either buy an RDS license or install an [RDP Wrapper](https://github.com/stascorp/rdpwrap).
