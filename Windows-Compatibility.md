@@ -34,6 +34,7 @@
 | Windows Server 2019 | Essentials | NO | |
 | Windows Server 2019 | Standard | **YES** | |
 | Windows Server 2019 | Datacenter | **YES** | |
+| Windows Server 2022 | Standard | **YES** | |
 | Windows Server 2022 | Datacenter | **YES** | |
 
 # Limitations
