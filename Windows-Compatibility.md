@@ -39,7 +39,7 @@
 | Windows Server 2022 | Datacenter | **YES** | |
 
 # Limitations
-On client versions of Windows (XP / Vista / 7/8 / 8.1 / 10), there is a limit to one active user session.
+On client versions of Windows (XP / Vista / 7/8 / 8.1 / 10), there is a limit to one active user session. Exception - Windows 10 Enterprise for virtual desktops)
 
 Windows Server is limited to 2 sessions (No RDS licenses).
 
