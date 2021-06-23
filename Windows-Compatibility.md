@@ -1,5 +1,6 @@
 | Windows Version  | Edition | Compatible? | Notes |
 | --- | --- | --- | --- |
+| Windows XP | Starter | NO | Not tested. The lack of support is evident from the [description on Wikipedia](https://en.wikipedia.org/wiki/Windows_XP_editions#Starter_Edition). |
 | Windows XP | Home | NO | |
 | Windows XP | Professional | **YES** | * Service Pack 3 only. Requires optional update KB961742. |
 | Windows Vista | Starter | NO | |
