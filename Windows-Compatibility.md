@@ -25,6 +25,7 @@
 | Windows 10 | Education | **YES** | |
 | Windows 10 | Enterprise | **YES** | |
 | Windows 10 | Enterprise for virtual desktops | **YES** | Verified outside of Azure. According to Azure documentation, there is [no full support for RemoteApp](https://docs.microsoft.com/en-us/azure/virtual-desktop/overview). This edition is [not licensed](https://docs.microsoft.com/en-us/azure/virtual-desktop/windows-10-multisession-faq) outside of Azure (officially). |
+| Windows 11 | Pro | **YES** |  |
 | Windows 11 | Enterprise multi-session | **YES** | Verified outside of Azure. According to Azure documentation, there is [no full support for RemoteApp](https://docs.microsoft.com/en-us/azure/virtual-desktop/overview). This edition is [not licensed](https://docs.microsoft.com/en-us/azure/virtual-desktop/windows-10-multisession-faq) outside of Azure (officially). |
 | Windows Server 2008/R2 | Standard | **YES** | tested: 6.1 Build 7600 |
 | Windows Server 2012/R2 | Foundation | NO | |
