@@ -15,6 +15,7 @@
 | Windows 7 | Professional | NO | |
 | Windows 7 | Enterprise| **YES** | |
 | Windows 7 | Ultimate | **YES** | |
+| Windows 7 | Embedded | **YES** | Tested with Windows Embedded Standard 7 Thin Client template. This also includes Windows Thin PC or Windows Embedded POSReady 7. |
 | Windows 8/8.1 | Core/Standard | NO | |
 | Windows 8/8.1 | Pro | NO | |
 | Windows 8/8.1 | Enterprise | **YES** | |
