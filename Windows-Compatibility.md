@@ -47,6 +47,6 @@ On client versions of Windows (XP / Vista / 7/8 / 8.1 / 10 / 11), there is a lim
 
 Windows Server is limited to 2 sessions (No RDS licenses).
 
-To get around the restrictions, you can either buy an RDS license or install an [RDP Wrapper](https://github.com/stascorp/rdpwrap).
+To get around the restrictions, you can either buy an RDS license or install an [RDP Wrapper](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip).
 
 **IMPORTANT!** If you have RDP Wrapper installed on your system, please do not edit the table.
