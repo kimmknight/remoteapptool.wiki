@@ -22,7 +22,7 @@
 | Windows 8/8.1 | Enterprise | **YES** | |
 | Windows RT | RT | NO | |
 | Windows 10 | Home | NO | |
-| Windows 10 | Pro | **YES** | * Didn't work in the early realeases of Pro. Now it does. |
+| Windows 10 | Pro | **YES** | * Didn't work in the early releases of Pro. Now it does. |
 | Windows 10 | Pro Education | NO | |
 | Windows 10 | Education | **YES** | |
 | Windows 10 | Enterprise | **YES** | |
