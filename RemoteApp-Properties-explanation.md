@@ -27,3 +27,5 @@
 **Command line parameters:** Specifies the command-line parameters used to launch the application (when Optional or Enforced are selected above).
 
 **File type associations:** Used to choose file types that will be associated with this RemoteApp. Only works when installing RemoteApps via MSI or if using RAWeb.
+
+**TSWebAccess:** Used by Windows Server RDWeb to determine whether a RemoteApp should be displayed or not.
