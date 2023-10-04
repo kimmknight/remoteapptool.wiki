@@ -10,4 +10,5 @@
 ## Other information
 
 * [Compatibility chart](https://github.com/kimmknight/remoteapptool/wiki/Windows-Compatibility)
+* [RemoteApp Properties explanation](https://github.com/kimmknight/remoteapptool/wiki/RemoteApp-Properties-explanation)
 * [Version history (pre-GitHub)](https://github.com/kimmknight/remoteapptool/wiki/Version-history-(pre-GitHub))
