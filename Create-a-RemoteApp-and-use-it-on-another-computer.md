@@ -3,7 +3,6 @@ This guide shows you how to use RemoteApp Tool 5.3.0.0 to create a RemoteApp on 
 In this scenario we create a RemoteApp for the software GIMP 2 which is installed on the HOST computer. The CLIENT computer will run GIMP 2 remotely. Both computers are on the same local network.
 
 ## 1. Enable Remote Desktop (HOST)
-[Download installer](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
 Remote Desktop can be enabled from **Remote** tab in the **System Properties** window.
 
