@@ -45,7 +45,9 @@ Locate the EXE or shortcut file for your application.
 
 ## 5. Confirm details and click Create... (HOST)
 
-You may change the **Server address** to the IP address of your host computer if you have connection problems on the client later.
+It is suggested that you change the **Server address** to the IP address of your host computer.
+
+(Note: You should give the host a static/reserved IP address.)
 
 ![](images/tutorial-create/confirm-details-and-click-create--host-.png)
 
