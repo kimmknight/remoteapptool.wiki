@@ -1,4 +1,4 @@
-This guide shows you how to use RemoteApp Tool 5.3.0.0 to create a RemoteApp on a HOST computer and then use the app remotely from a CLIENT computer.
+This guide shows you how to use RemoteApp Tool to create a RemoteApp on a HOST computer and then use the app remotely from a CLIENT computer.
 
 In this scenario we create a RemoteApp for the software GIMP 2 which is installed on the HOST computer. The CLIENT computer will run GIMP 2 remotely. Both computers are on the same local network.
 
@@ -8,15 +8,15 @@ Remote Desktop can be enabled from **Remote** tab in the **System Properties** w
 
 You can get to System Properties in a different ways, depending on your operating system.
 
-**Windows XP**
+**Windows XP:**
 
 **Start Menu** > Right-click **My Computer** > Click **Properties** > Click the **Remote tab**
 
-**Windows 7**
+**Windows 7:**
 
 **Start Menu** > Right-click **Computer** > Click **Properties** > Click **Remote settings**
 
-**Windows 8.1 & 10**
+**Windows 8.1 & 10:**
 
 Right-click **Start Menu** > Click **System** > Click **Remote settings**
 
@@ -47,7 +47,7 @@ Locate the EXE or shortcut file for your application.
 
 It is suggested that you change the **Server address** to the IP address of your host computer.
 
-(Note: You should give the host a static/reserved IP address.)
+(Note: The host should have a static/reserved IP address.)
 
 ![](images/tutorial-create/confirm-details-and-click-create--host-.png)
 
