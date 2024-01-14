@@ -1,4 +1,5 @@
 **v0.2.0.0 (August 2011)**
+
 [Download ZIP](files/RemoteAppTool_v0200.zip)
 
 * Initial public release
@@ -7,6 +8,7 @@
 
 
 **v4.0.2.5 (May 2013)**
+
 [Download ZIP](files/RemoteAppTool_v4025.zip)
 
 * Requires admin privileges to run
@@ -17,6 +19,7 @@
 
 
 **v5.0.1.0 (March 2016)**
+
 [Download ZIP](files/remoteapptool5010.zip)
 
 * Rewrote lots of code
@@ -34,6 +37,7 @@
 
 
 **v5.3.0.0 (November 2016)**
+
 [Download ZIP](files/RemoteApp%20Tool%205300.zip)
 [Download MSI](files/RemoteApp%20Tool%205300.msi)
 
