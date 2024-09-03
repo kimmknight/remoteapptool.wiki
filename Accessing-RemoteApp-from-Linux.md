@@ -1,6 +1,6 @@
 ## Seamlessly accessing Windows RemoteApps from Linux
 
-1. First of all enable Remote Desktop on Windows, as described in the first step [https://github.com/kimmknight/remoteapptool/wiki/Create-a-RemoteApp-and-use-it-on-another-computer#1-enable-remote-desktop-host](here).
+1. First of all enable Remote Desktop on Windows, as described in the first step [here](https://github.com/kimmknight/remoteapptool/wiki/Create-a-RemoteApp-and-use-it-on-another-computer#1-enable-remote-desktop-host).
 2. Then (still on Windows), add `explorer.exe` as a remote app:
     
     ![image](https://github.com/user-attachments/assets/9bdb8953-f4dd-4e8f-95f9-ed1cd1639e33)
