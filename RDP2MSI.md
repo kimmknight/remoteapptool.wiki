@@ -4,7 +4,7 @@
 
 ## Purpose
 
-This utility simplifies RemoteApp distribution by packaging RDP connections into standard Windows Installer packages (a feature that used to be available in Server 2008R2). It uses the [WiX Toolset](https://wixtoolset.org/) to generate `.msi` files, which can be installed manually or distributed via Group Policy, SCCM, or other deployment tools.
+This utility simplifies RemoteApp distribution by packaging RDP connections into standard Windows Installer packages (a feature discontinued after Server 2008R2). It uses the [WiX Toolset](https://wixtoolset.org/) to generate `.msi` files, which can be installed manually or distributed via Group Policy, SCCM, or other deployment tools.
 
 ## Basic Usage
 
