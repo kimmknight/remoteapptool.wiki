@@ -1,6 +1,6 @@
 # RDP2MSI
 
-`RDP2MSI.exe` is a command-line tool that converts a `.rdp` file into a `.msi` installer for easier deployment of RemoteApps.
+`RDP2MSI.exe` is a command-line tool that converts a `.rdp` file into a `.msi` installer for easier deployment of RemoteApps. It comes with RemoteApp Tool.
 
 ## Purpose
 
