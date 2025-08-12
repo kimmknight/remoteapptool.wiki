@@ -28,4 +28,4 @@
 
 **File type associations:** Used to choose file types that will be associated with this RemoteApp. Only works when installing RemoteApps via MSI or if using RAWeb.
 
-**TSWebAccess:** Used by Windows Server RDWeb to determine whether a RemoteApp should be displayed or not.
+**TSWebAccess:** Used by [RAWeb](https://github.com/kimmknight/raweb) or Windows Server RDWeb to determine whether a RemoteApp should be displayed in the web interface or not.
